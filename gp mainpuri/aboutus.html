@@ -1,0 +1,336 @@
+
+
+<!DOCTYPE html>
+<head>
+  
+    <script type="text/javascript">
+        var rev = "fwd";
+        function titlebar(val) {
+            var msg = "Govt. Polytechnic Mainpuri(U.P.)";
+            var res = " ";
+            var speed = 100;
+            var pos = val;
+
+            msg = msg;
+            var le = msg.length;
+            if (rev == "fwd") {
+                if (pos < le) {
+                    pos = pos + 1;
+                    scroll = msg.substr(0, pos);
+                    document.title = scroll;
+                    timer = window.setTimeout("titlebar(" + pos + ")", speed);
+                }
+                else {
+                    rev = "bwd";
+                    timer = window.setTimeout("titlebar(" + pos + ")", speed);
+                }
+            }
+            else {
+                if (pos > 0) {
+                    pos = pos - 1;
+                    var ale = le - pos;
+                    scrol = msg.substr(ale, le);
+                    document.title = scrol;
+                    timer = window.setTimeout("titlebar(" + pos + ")", speed);
+                }
+                else {
+                    rev = "fwd";
+                    timer = window.setTimeout("titlebar(" + pos + ")", speed);
+                }
+            }
+        }
+
+        titlebar(0);
+</script>
+
+
+    <title > </title>
+    <!-- Meta -->
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="">
+    <meta name="author" content="">    
+    <link rel="shortcut icon" href="/Content/Logo/mainpurilogo.jpg"> 
+    <link href='http://fonts.googleapis.com/css?family=Open+Sans:300,400,600,700' rel='stylesheet' type='text/css'>   
+    <!-- Global CSS -->
+    <link rel="stylesheet" href="/Content/assets/plugins/bootstrap/css/bootstrap.min.css">   
+    <!-- Plugins CSS -->    
+    <link rel="stylesheet" href="/Content/assets/plugins/font-awesome/css/font-awesome.css">
+    <link rel="stylesheet" href="/Content/assets/plugins/flexslider/flexslider.css">
+    <link rel="stylesheet" href="/Content/assets/plugins/pretty-photo/css/prettyPhoto.css"> 
+    <!-- Theme CSS -->  
+    <link id="theme-style" rel="stylesheet" href="css/style.css">
+    <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
+    <!--[if lt IE 9]>
+      <script src="https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js"></script>
+      <script src="https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js"></script>
+    <![endif]-->
+</head> 
+   
+
+<body class="home-page">
+   <script>
+       $(document).ready(function () {
+           $("#headerid").freezeHeader();
+       })
+   </script>
+        <!-- ******HEADER****** --> 
+        <header class="header" id="headerid"  style="background-image:url('../Images/Banner/1.jpg');">  
+            <div  style="background-color:#F75700">
+               
+                <div class="container" >              
+                    <ul class="social-icons col-md-6 col-sm-6 col-xs-12 hidden-xs">
+                    </ul><!--//social-icons-->
+                    <div class="contact pull-right" style="margin-bottom:5px;">
+                         
+                      <p class="phone" style="color:black; font-weight:bold;"><i class="fa fa-sign-in "></i><a href="/Home/Login" style="color:black; font-weight:bold;">Login</a></p> 
+                       
+                    </div>  
+                     <div class="contact pull-right" style="margin-right:10px;">
+                          <p class="email"   ><i class="fa fa-envelope"></i><a href="#" style="color:black; font-weight:bold;text-align:left ">gpmainpuri@rediffmail.com</a></p>
+                     
+                       
+                    </div>
+                        
+                </div>      
+            </div><!--//to-bar-->
+            <div class=" container pull-center" style="text-align:center; ">
+                <div class="logo col-md-12">
+                   
+                   <a href="#"><img class="img-responsive" src="images/logo.jpeg"  alt="Logo"></a>
+                </div>
+              </div><!--//info-->
+         <!--//info-->
+            <!--//header-main-->
+        </header><!--//header-->
+
+        
+        <!-- ******NAV****** -->
+        <nav class="main-nav" style="background-color:#F75700"  role="navigation">
+            <div class="container">
+                <div class="navbar-header" style="background-color:#F75700">
+                    <button class="navbar-toggle" type="button" data-toggle="collapse" data-target="#navbar-collapse">
+                        <span class="sr-only">Toggle navigation</span>
+                        <span class="icon-bar"></span>
+                        <span class="icon-bar"></span>
+                        <span class="icon-bar"></span>
+                    </button><!--//nav-toggle-->
+                </div><!--//navbar-header-->            
+                <div class="navbar-collapse collapse" id="navbar-collapse">
+                    <ul class="nav navbar-nav">
+                        <li class="nav-item" ><a href="index.html">HOME</a></li>
+                        <li class="nav-item dropdown" >
+                            <a class="dropdown-toggle" data-toggle="dropdown" data-hover="dropdown" data-delay="0" data-close-others="false" href="aboutus.html">ABOUT US<i class="fa fa-angle-down"></i></a>
+                            <ul class="dropdown-menu">
+                                <li><a href="aboutus.html">History</a></li>
+                                             
+                            </ul>
+                        </li>
+                          <li class="nav-item dropdown" >
+                            <a class="dropdown-toggle" data-toggle="dropdown" data-hover="dropdown" data-delay="0" data-close-others="false" href="#">ACADEMICS<i class="fa fa-angle-down"></i></a>
+                            <ul class="dropdown-menu">
+                                <li><a href="../Home/Departments">Department</a></li>                                
+                                
+                            </ul>
+                        </li>
+                        <li class="nav-item dropdown" style="">
+                            <a   data-delay="0" data-close-others="false" href="placement.html">PLACEMENT</a>
+                        </li>
+                                                
+                      
+                        <li class="nav-item dropdown">
+                            <a class="dropdown-toggle" data-toggle="dropdown" data-hover="dropdown" data-delay="0" data-close-others="false" href="#">Students <i class="fa fa-angle-down"></i></a>
+                            <ul class="dropdown-menu">
+                                <li><a href="stdaddmission.html">Admission</a></li>
+                                <li><a href="images/Registered Students.pdf" target="_blank">Registered Students</a></li>
+                                <li><a href="images/result.pdf" target="_blank">Result</a></li>
+                            </ul>
+                        </li>
+                      
+                      <!--//dropdown-->
+                        
+                        <li class="nav-item dropdown" style="">
+                            <a class="nav-item" href="importantlink.html">ImportantLinks</a>
+                        </li>
+                        <!--//dropdown-->
+                         <li class="nav-item"><a href="graven.html" style=" ">Grievance</a></li>
+                        <li class="nav-item"><a href="contact.html" style=" ">CONTACT</a></li>
+
+                       <li class="nav-item" style=""><a href="gallery.html">Gallery</a></li>
+                        <li class="nav-item dropdown" >
+                            <a class="dropdown-toggle" data-toggle="dropdown" data-hover="dropdown" data-delay="0" data-close-others="false" href="#">Anti-Ragging<i class="fa fa-angle-down"></i></a>
+                            <ul class="dropdown-menu">
+                                <li><a target="_blank" href="https://docs.google.com/forms/d/e/1FAIpQLSc_dSLzumU-rSVaTSCc9UC_p0vWM5Mw108ethFBZY0zGHFdRA/viewform">Report Ragging</a></li>                                
+                               
+                            </ul>
+                        </li>
+                        
+                    </ul><!--//nav-->
+                </div><!--//navabr-collapse-->
+            </div><!--//container-->
+        </nav><!--//main-nav-->  
+    </header>
+    <div class="page-content">
+        <div class="row page-row">
+            <article class="welcome col-md-8 col-sm-7">
+
+                <section class="widget" style="border-radius: 18px; padding: 5px;">
+                    <h3 class="has-divider text-highlight" style="margin-left: 23px; font-weight: 600; color: #046D9A;">History</h3>
+                    <ul class="custom-list-style">
+                        
+
+                        <li><i class="fa fa-quote-left">&nbsp; &nbsp;<b style="font-size:larger">परिचय :-</b></i>
+                           
+                            <p>संस्थान की स्थापना 1983-84 में शासनादेश संख्या 4872/18 - टी0ई0-2-164(बी)/83 दिनांक 29.10.1983 को स्थापित हुई | इस संस्थान की बस स्टैंड व रेलवे स्टेशन से दुरी लगभग 04 किमी0 सुरक्षा हेतु संस्थान एवं छात्रावास सीसीटीवी कैमरों से लैस है एवं संस्थान को वाई-फाई रिलायन्स जिओ द्वारा किया गया है|</p>
+                        </li>
+                        <hr />
+                         <li><i class="fa fa-quote-left">&nbsp; &nbsp;<b style="font-size:larger">प्रवेश प्रक्रिया एवं परीक्षा प्रणाली :-</b></i>
+                           
+                            <p>संस्थान में छात्र-छात्राओं का प्रवेश संयुक्त प्रवेश परीक्षा परिषद लखनऊ उत्तर प्रदेश के माध्यम से होता है तथा संस्थागत परीक्षाएं सेमेस्टर प्रणाली से संपन्न करायी जाती है</p>
+                        </li>
+                          <hr />
+                        <li><i class="fa fa-quote-left">&nbsp; &nbsp;<b style="font-size:larger">पुस्तकालय :-</b></i>
+                           
+                            <p>संस्थान में सुसज्जित पुस्तकालय है जिसमें 4902 पाठ्य-पुस्तकें, 207 रिफ्रेन्स बुक , 20 जर्नल्स एवं 1265 सोशल वेलफेयर बुक्स उपलब्ध है कुल 7352 पुस्तकें हैं</p>
+                        </li>
+                          <hr />
+                         <li><i class="fa fa-quote-left">&nbsp; &nbsp;<b style="font-size:larger">छात्र सुविधाएं (छात्रावास संबंधित सुविधाएं) :-</b></i>
+                           
+                            <p>संस्थान में 45 छात्रों  के रहने की  सुविधा उपलब्ध है जिसमें 15 कमरे समस्त सुविधाओं से युक्त है तथा प्रत्येक कमरे में 3 छात्रों के रहने की सुविधा है छात्रावास में मैस, कामन रूम डाइनिंग हाल रिक्रियन रूम आदि की सुविधा उपलब्ध है।.</p>
+                        </li>
+                          <hr />
+                        <li><i class="fa fa-quote-left">&nbsp; &nbsp;<b style="font-size:larger">छात्र सुविधाएं :-</b></i>
+                           
+                            <p>संस्थान में छात्र/छात्राओं के खेलकूद हेतु इन्डोर गेम्स एवं आउटडोर गेम्स की सुविधा है| संस्था का स्वयं क्रीड़ास्थल है वाद-विवाद प्रतियोगिता/वार्षिकोउत्सव/ पर्सनालिटी डवलपमेंट रक्तदान /राष्ट्रीय कृमि दिवस आदि क्रिया कलाप संस्थान में आयोजित होते हैं</p>
+                        </li>
+                          <hr />
+                         <li><i class="fa fa-quote-left">&nbsp; &nbsp;<b style="font-size:larger">प्रयोगशालाएं :-</b></i>
+                           
+                            <p>संस्थान में इलेक्ट्रॉनिक्स इंजी0, इलेक्ट्रॉनिक्स(ए0 एम0 आई0) इंजी0, आई0सी0  इंजी0 पाठ्यक्रमों के लिए सुसज्जित प्रयोगशालायें , कर्मशाला एवं 50 कंप्यूटर्स से युक्त कंप्यूटर लैब उपलब्ध है जिनमें पाठ्यक्रम के अनुसार प्रयोगात्मक कार्यो हेतु उपकरण एवं साज-सज्जा उपलब्ध है ।  संस्थान लैंग्वेज लैब की स्थापना की गयी है  एवं वर्चुअल क्लास रूम के माध्यम से छात्र/ छात्राओं को अन ऑनलाइन क्लासेस का सजीव प्रसारण द्वारा प्रशिक्षित किया जा रहा है।</p>
+                        </li>
+                          <hr />
+                    </ul>
+                </section>
+            </article>
+            <!--//page-content-->
+            <aside class="page-sidebar  col-md-3 col-md-offset-1 col-sm-4 col-sm-offset-1">
+                <section class="widget has-divider" style="padding: 20px; border-radius: 5px;">
+                    <h3 class="title">Video tour</h3>
+                        <iframe class="iframe" src="https://www.youtube.com/embed/eoBtHfZcres" frameborder="0" allowfullscreen=""></iframe>
+                </section>
+                <section class="widget" style="padding: 20px; border-radius: 5px;">
+                    <h3 class="title">Contact</h3>
+                    <p class="street-address">Govt. Polytechnic Mainpuri U.P.</p>
+                    <p class="street-address">Near mandi samiti, Agra road Mainpuri (U.P.) INDIA</p>
+                    <span class="postal-code">Pin : 205001</span><br>
+                    <hr />
+                    <p class="tel"><i class="fa fa-phone"></i>Mobile : Head Electronics 8077103072, Head I C 7999062669, Hostel Warden 8755662700</p>
+                    <p class="email"><i class="fa fa-envelope"></i>Email: <a href="#">gpmainpuri@rediffmail.com</a></p>
+                </section>
+                <!--//widget-->
+            </aside>
+        </div>
+        <!--//page-row-->
+    </div>
+    <!--//page-content-->
+</div>
+<!--//page-->
+</div>
+<!--//content-->
+<!--//wrapper-->
+    
+      <!-- ******FOOTER****** -->
+     
+    <footer class="footer img-responsive" style="background-image:url('../Images/Banner//background.jpg');">
+        <div class="footer-content">
+            <div class="container">
+                <div class="row">
+                <div class="footer-col col-md-3 col-sm-4 about">
+                    <div class="footer-col-inner">
+                        <h3>About the College</h3>
+                       
+                        <img src="images/mainpurilogo.jpeg" height="110" width="110" style="padding:10px; border-radius:20px" class="img-responsive pull-left"/> <p style="text-align:justify;">संस्थान की स्थापना 1983-84 में शासनादेश संख्या 4872/18 - टी0ई0-2-164(बी)/83 दिनांक 29.10.1983 को स्थापित हुई | इस संस्थान की बस स्टैंड व रेलवे स्टेशन से दुरी लगभग 04 किमी0 सुरक्षा हेतु संस्थान एवं छात्रावास सीसीटीवी कैमरों से लैस है एवं संस्थान को वाई-फाई रिलायन्स जिओ द्वारा किया गया है|</p>
+
+                        <hr />
+                       
+                        
+                    </div><!--//footer-col-inner-->
+                </div><!--//foooter-col-->
+                  
+                <div class="footer-col col-md-6 col-sm-8 newsletter">
+                    <div class="footer-col-inner " style="text-align:center;">
+                        <h3> </h3>
+                        <br />
+                        <img src="images/link,png.png" height="70" width="150" />
+                        <ul>
+                            <li><a href="#"><i class="fa fa-caret-right"></i>About us</a></li>
+                            <li><a href="#"><i class="fa fa-caret-right"></i>Contact us</a></li>
+                            <li><a href="#" target="_blank"><i class="fa fa-caret-right"></i>Gallery</a></li>
+                            <li><a href="#"><i class="fa fa-caret-right"></i>Placement</a></li>
+                        </ul>
+                        
+                       
+                        <hr />
+                     </div><!--//footer-col-inner-->
+                </div><!--//foooter-col--> 
+                <div class="footer-col col-md-3 col-sm-12 contact">
+                    <div class="footer-col-inner">
+                        <h3>Contact us</h3>
+                        <div class="row">
+                            <p class="adr clearfix col-md-12 col-sm-4">
+                                <i class="fa fa-map-marker pull-left"></i>        
+                                <span class="adr-group pull-left">       
+                                    <span class="street-address">Govt. Polytechnic Mainpuri U.P.</span><br>
+                                    <span class="region">Near mandi samiti, Agra road Mainpuri (U.P.) India</span><br>
+                                    <span class="postal-code">Pin : 205001</span><br>
+                                    
+                                    <span class="country-name"><i class="fa fa-phone"></i>Mobile :Head Electronics 8077103072, Head I C 7999062669, Hostel Warden 8755662700 </span><br />
+                            <span class="email "><i class="fa fa-envelope"></i><a href="#">Email : gpmainpuri@rediffmail.com</a></span>
+                            </span>
+                            </p>
+                        </div> 
+                        <hr />
+                    </div><!--//footer-col-inner-->            
+                </div><!--//foooter-col-->   
+                </div>   
+            </div>        
+        </div><!--//footer-content-->
+        <div class="bottom-bar" style="background-color:#F75700">
+            <div class="container">
+                <div class="row">
+                    <small class="copyright col-md-6 col-sm-12 col-xs-12">Copyright  2023 GOVT POLYTECHNIC MAINPURI (U.P.)         ------Best view on Google Crome Browser------ </small>
+                    <ul class="social pull-right col-md-6 col-sm-12 col-xs-12">
+                       
+                        <li><a href="#" ><i class="fa fa-facebook"></i></a></li>
+                        <li><a href="#" ><i class="fa fa-youtube"></i></a></li>
+                        
+                        <li class="row-end"><a href="#" ><i class="fa fa-rss"></i></a></li>
+                    </ul><!--//social-->
+                </div><!--//row-->
+            </div><!--//container-->
+        </div><!--//bottom-bar-->
+    </footer><!--//footer-->
+     
+   
+    <!-- Javascript --> 
+        
+         <link rel="stylesheet" href="http://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js"></script>
+  <script src="http://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
+                 
+    <script type="text/javascript" src="/Content/assets/plugins/jquery-1.12.3.min.js"></script>
+    <script type="text/javascript" src="/Content/assets/plugins/bootstrap/js/bootstrap.min.js"></script> 
+    <script type="text/javascript" src="/Content/assets/plugins/bootstrap-hover-dropdown.min.js"></script> 
+    <script type="text/javascript" src="/Content/assets/plugins/back-to-top.js"></script>
+    <script type="text/javascript" src="/Content/assets/plugins/jquery-placeholder/jquery.placeholder.js"></script>
+    <script type="text/javascript" src="/Content/assets/plugins/pretty-photo/js/jquery.prettyPhoto.js"></script>
+    <script type="text/javascript" src="/Content/assets/plugins/flexslider/jquery.flexslider-min.js"></script>
+    <script type="text/javascript" src="/Content/assets/plugins/jflickrfeed/jflickrfeed.min.js"></script> 
+    <script type="text/javascript" src="/Content/assets/js/main.js"></script>            
+</body>
+
+
+</html> 
+
+  
